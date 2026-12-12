@@ -1,0 +1,36 @@
+{
+  "name": "wordpress-toolkit",
+  "version": "1.0.0",
+  "description": "Secure, standards-compliant WordPress plugins, block themes and Gutenberg blocks.",
+  "author": {
+    "name": "Aotus"
+  },
+  "license": "MIT",
+  "skills": "skills",
+  "commands": "commands",
+  "aotus": {
+    "apps": [
+      "ide",
+      "agent",
+      "cli"
+    ],
+    "minVersions": {
+      "ide": "1.3.10",
+      "agent": "1.1.8",
+      "cli": "1.1.10"
+    },
+    "categories": [
+      "CMS",
+      "PHP"
+    ],
+    "icon": "icon.svg",
+    "capuchinPreferred": [
+      "commands/wp-review.md"
+    ]
+  },
+  "homepage": "https://github.com/AotusAI/wordpress-toolkit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AotusAI/wordpress-toolkit.git"
+  }
+}
